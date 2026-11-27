@@ -1,0 +1,30 @@
+/* toujour commencer par le body et le style de la typo 
+
+Mobile d'abord */
+
+body{
+    font-family: sans-serif;
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 0;
+    color: #2A2A2A;
+
+    height: 3000px;
+}
+
+.slider ul {
+    list-style: none;
+    padding: 0;
+}
+
+.slider__btn button{
+    cursor: pointer;
+}
+
+.slider__el{
+    display: none;
+}
+
+.slider__el--show{
+    display: block;
+}
